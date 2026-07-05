@@ -1,0 +1,12 @@
+services:
+  aeo-response-normalization-api-go:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+      LOG_LEVEL: info
+      APP_ENV: dev
+      READ_TIMEOUT: 10s
+      WRITE_TIMEOUT: 35s
+      MAX_REQUEST_BODY_BYTES: "1048576"
